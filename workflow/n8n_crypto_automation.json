@@ -1,0 +1,46 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "mode": "everyDay",
+        "hour": 0,
+        "minute": 0
+      },
+      "name": "Daily Trigger",
+      "type": "n8n-nodes-base.cron",
+      "typeVersion": 1,
+      "position": [200, 300],
+      "id": "node1"
+    },
+    {
+      "parameters": {
+        "command": "cmd",
+        "arguments": [
+          "/c",
+          "cd /d C:\\\\Users\\\\Dell\\\\Downloads\\\\crypto-viral-ai-automation\\\\crypto-viral-ai-automation && python run_pipeline.py"
+        ]
+      },
+      "name": "Run Full Pipeline",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [500, 300],
+      "id": "node2"
+    }
+  ],
+  "connections": {
+    "Daily Trigger": {
+      "main": [
+        [
+          {
+            "node": "Run Full Pipeline",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "name": "Crypto Viral Content Automation - Simplified",
+  "active": false,
+  "settings": {}
+}

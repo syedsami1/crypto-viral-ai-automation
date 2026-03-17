@@ -1,0 +1,6 @@
+Analyze the following viral crypto content data and extract key patterns. Focus on: top viral hooks, common crypto narratives, trending topics, storytelling formats, and emotional triggers. Provide structured insights in a clear, concise, and actionable format.
+
+Data Sample:
+{data}
+
+Structured Insights (e.g., bullet points or numbered list for each category):

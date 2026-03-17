@@ -1,0 +1,37 @@
+Based on the following viral patterns, generate 5 Instagram Reel ideas, 3 YouTube Video ideas, and 3 Twitter Thread ideas. For each idea, provide a Hook, Topic, Storyline, and an optional Script Outline. Ensure the ideas are creative, engaging, and relevant to the crypto space, leveraging the identified viral patterns.
+
+Output the ideas in a single JSON object with the following structure:
+
+```json
+{
+  "instagram_reels": [
+    {
+      "hook": "",
+      "topic": "",
+      "storyline": "",
+      "script_outline": ""
+    }
+  ],
+  "youtube_videos": [
+    {
+      "hook": "",
+      "topic": "",
+      "storyline": "",
+      "script_outline": ""
+    }
+  ],
+  "twitter_threads": [
+    {
+      "hook": "",
+      "topic": "",
+      "storyline": "",
+      "script_outline": ""
+    }
+  ]
+}
+```
+
+Viral Patterns:
+{patterns}
+
+JSON Output:
